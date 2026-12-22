@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alexgoku201020-max.github.io/CancelIt/sitemap.xml
